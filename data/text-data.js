@@ -51,7 +51,7 @@ const TEXT_POSTS = [
   },
   {
     href:       "/text/cioran_entretien/",
-    img:        "images/text/cioran_entretien/cioran_entretien00.webp",
+    img:        "/images/text/cioran_entretien/cioran_entretien00.webp?v=20261205-bw",
     alt:        "— 인터뷰",
     title:      "— 인터뷰",
     author:     "에밀 시오랑",
@@ -71,7 +71,7 @@ const TEXT_POSTS = [
   },
   {
     href:       "/text/cezanne_bernard/",
-    img:        "images/text/cezanne_bernard/cezanne-mont-sainte-victoire_main_01.webp",
+    img:        "/images/text/cezanne_bernard/cezanne-mont-sainte-victoire_main_01.webp?v=20261205-bw",
     alt:        "— 에밀 베르나르에게 보내는 편지",
     title:      "— 에밀 베르나르에게 보내는 편지",
     author:     "폴 세잔",
@@ -81,7 +81,7 @@ const TEXT_POSTS = [
   },
   {
     href:       "/text/gb_01/",
-    img:        "images/text/gb_01/17227368886.jpg",
+    img:        "/images/text/gb_01/17227368886.jpg?v=20261205-bw",
     alt:        "— 『댄디즘과 조지 브러멀』 서문",
     title:      "— 『댄디즘과 조지 브러멀』 서문",
     author:     "쥘 바르베 도르비이",
@@ -91,7 +91,7 @@ const TEXT_POSTS = [
   },
   {
     href:       "/text/dialogue-petite-edition/",
-    img:        "/images/sound/day_02/text_03_01_main.webp",
+    img:        "/images/text/dialogue-petite-edition/text_03_01_main.webp?v=20261205-bw",
     alt:        "— 소규모 출판에 관한 대화",
     title:      "— 소규모 출판에 관한 대화",
     author:     "브뤼노 루아",
