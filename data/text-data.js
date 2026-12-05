@@ -51,7 +51,7 @@ const TEXT_POSTS = [
   },
   {
     href:       "/text/cioran_entretien/",
-    img:        "/images/text/cioran_entretien/cioran_entretien_main.webp?v=20261205-1246",
+    img:        "/images/text/cioran_entretien/cioran_entretien_main.webp?v=20261205-1304",
     alt:        "— 인터뷰",
     title:      "— 인터뷰",
     author:     "에밀 시오랑",
