@@ -41,7 +41,7 @@ const TEXT_POSTS = [
   },
   {
     href:       "/text/gombrowicz/",
-    img:        "images/text/gombrowicz/gombrowicz_main.jpg",
+    img:        "/images/text/gombrowicz/gombrowicz_main.jpg?v=20261205-1246",
     alt:        "— 일기",
     title:      "— 일기",
     author:     "비톨드 곰브로비치",
@@ -51,7 +51,7 @@ const TEXT_POSTS = [
   },
   {
     href:       "/text/cioran_entretien/",
-    img:        "/images/text/cioran_entretien/cioran_entretien00.webp?v=20261205-bw",
+    img:        "/images/text/cioran_entretien/cioran_entretien_main.webp?v=20261205-1246",
     alt:        "— 인터뷰",
     title:      "— 인터뷰",
     author:     "에밀 시오랑",
